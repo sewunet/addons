@@ -16,6 +16,8 @@ from the same repository and change its commit below.
 | `mrp_multi_level` | [manufacture](https://github.com/OCA/manufacture/tree/3e4e4289061d) | `3e4e4289061d` | LGPL-3 |
 | `mrp_warehouse_calendar` | [manufacture](https://github.com/OCA/manufacture/tree/3e4e4289061d) | `3e4e4289061d` | LGPL-3 |
 | `partner_statement` | [account-financial-reporting](https://github.com/OCA/account-financial-reporting/tree/cb29a0138464) | `cb29a0138464` | AGPL-3 |
+| `payroll` | [payroll](https://github.com/OCA/payroll/tree/29747b30e9af) | `29747b30e9af` | LGPL-3 |
+| `payroll_account` | [payroll](https://github.com/OCA/payroll/tree/29747b30e9af) | `29747b30e9af` | LGPL-3 |
 | `purchase_analytic` | [account-analytic](https://github.com/OCA/account-analytic/tree/a6414c0e32e7) | `a6414c0e32e7` | AGPL-3 |
 | `purchase_request` | [purchase-workflow](https://github.com/OCA/purchase-workflow/tree/c03d8253e21c) | `c03d8253e21c` | LGPL-3 |
 | `quality_control_oca` | [manufacture](https://github.com/OCA/manufacture/tree/3e4e4289061d) | `3e4e4289061d` | AGPL-3 |
